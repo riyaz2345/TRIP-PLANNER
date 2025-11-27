@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Trip Planner</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons & PDF Export Library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- CINEMATIC BACKGROUND -->
+  <div class="cinematic-bg">
+  <!-- Nature Landscape -->
+  <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+
+  <!-- Mountain Scene -->
+  <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2">
+
+  <!-- Beach Sunset -->
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+</div>
+  <div class="cinematic-overlay"></div>
+
+  <header>
+    <h1>🌴 Trip Planner</h1>
+    <p>Create your perfect travel plan</p>
+  </header>
+
+  <section class="planner-section">
+    <div class="planner-box">
+
+      <h2>Plan Your Trip</h2>
+
+      <label>Enter Budget (₹):</label>
+      <input type="number" id="budget" placeholder="Example: 15000" />
+
+      <label>Select Days:</label>
+      <input type="number" id="days" placeholder="Example: 5" />
+
+      <label>Select Hotel Type:</label>
+      <select id="hotel">
+        <option value="budget">Budget</option>
+        <option value="standard">Standard</option>
+        <option value="luxury">Luxury</option>
+      </select>
+
+      <label>Select Destination:</label>
+      <select id="destination">
+        <option value="Goa">Goa</option>
+        <option value="Manali">Manali</option>
+        <option value="Kerala">Kerala</option>
+        <option value="Jaipur">Jaipur</option>
+      </select>
+
+      <button onclick="generatePlan()">Generate Plan</button>
+    </div>
+  </section>
+
+  <!-- POPUP -->
+  <div id="popup" class="popup-overlay">
+    <div class="popup-box">
+      <div id="popup-content"></div>
+      <button class="close-btn" onclick="closePopup()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

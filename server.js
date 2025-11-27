@@ -1,0 +1,1 @@
+const express=require('express');const cors=require('cors');const fs=require('fs');const app=express();app.use(cors());app.use(express.json());let db={trips:[]};app.post('/save-trip',(req,res)=>{db.trips.push(req.body);res.json({message:'Saved'});});app.get('/trips',(req,res)=>res.json(db));app.listen(3000);

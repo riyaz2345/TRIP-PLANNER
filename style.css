@@ -1,0 +1,276 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: white;
+  min-height: 100vh;
+}
+
+/* ---- Cinematic Background ---- */
+
+.cinematic-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -2;
+}
+
+.cinematic-bg img {
+  position: absolute;
+  width: 110%;
+  height: 110%;
+  object-fit: cover;
+  opacity: 0;
+  animation: cineFade 30s infinite ease-in-out;
+  filter: brightness(0.75) saturate(1.2) contrast(1.15);
+}
+
+.cinematic-bg img:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.cinematic-bg img:nth-child(2) {
+  animation-delay: 10s;
+}
+
+.cinematic-bg img:nth-child(3) {
+  animation-delay: 20s;
+}
+
+@keyframes cineFade {
+  0% {
+    opacity: 0;
+    transform: scale(1.15) translateX(-20px);
+  }
+
+  10% {
+    opacity: 1;
+    transform: scale(1.05) translateX(0);
+  }
+
+  33% {
+    opacity: 1;
+    transform: scale(1.1) translateX(10px);
+  }
+
+  43% {
+    opacity: 0;
+    transform: scale(1.15) translateX(20px);
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+.cinematic-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle,
+      rgba(0, 0, 0, 0.3),
+      rgba(0, 0, 0, 0.6));
+  z-index: -1;
+}
+
+/* ------- Planner Box -------- */
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.planner-section {
+  display: flex;
+  justify-content: center;
+}
+
+.planner-box {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 25px;
+  border-radius: 14px;
+  width: 350px;
+  backdrop-filter: blur(12px);
+}
+
+label {
+  margin-top: 10px;
+  display: block;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+/* --------- POPUP ----------- */
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.popup-box {
+  background: #fff;
+  color: #000;
+  padding: 18px;
+  width: 90%;
+  max-width: 700px;
+  max-height: 92vh;
+  overflow-y: auto;
+  border-radius: 18px;
+}
+
+/* Banner Image */
+
+.summary-banner {
+  width: 100%;
+  height: 230px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+/* Titles */
+
+.summary-title {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.section-title {
+  font-size: 20px;
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+/* Stats */
+
+.stats-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.stat-pill {
+  background: #dd2476;
+  padding: 6px 14px;
+  border-radius: 999px;
+  color: white;
+  font-size: 13px;
+}
+
+/* Cost Table */
+
+.cost-table {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.cost-table td {
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Map */
+
+.map-box {
+  width: 100%;
+  height: 260px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Lists */
+
+.item-list {
+  padding-left: 20px;
+  margin-top: 6px;
+}
+
+.item-list li {
+  margin-bottom: 4px;
+}
+
+/* Action Buttons */
+
+.popup-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-whatsapp {
+  background: #25d366;
+  color: #053d1b;
+}
+
+.btn-instagram {
+  background: linear-gradient(45deg, #fccc63, #ff5f6d, #c32aa3);
+  color: #fff;
+}
+
+.btn-pdf {
+  background: #007bff;
+  color: #fff;
+}
+
+.btn-copy {
+  background: #666;
+  color: #fff;
+}
+
+.close-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 12px;
+  background: #dd2476;
+  color: white;
+  border-radius: 12px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
